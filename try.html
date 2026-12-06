@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تجربة البوت الحية — إدارة تليجرام وواتساب الزبون</title>
+  <link rel="stylesheet" href="/try.css?v=salon-gold-1">
+<link rel="stylesheet" href="/msgr-sim.css?v=salon-gold-1">
+<!-- hq-studio:start -->
+<link rel="stylesheet" href="/hq-studio.css?v=salon-gold-1">
+<script defer src="/hq-studio.js?v=617eb6a052"></script>
+<!-- hq-studio:end -->
+<link rel="stylesheet" href="/theme-gold.css?v=salon-gold-1">
+</head>
+<body>
+  <header class="sim-topbar">
+    <div class="topbar-right">
+      <a href="/" class="back-link">→ العودة للرئيسية</a>
+      
+    </div>
+    <div class="topbar-actions">
+      
+      <button id="btnResetSim" class="tool-btn">🔄 إعادة ضبط</button>
+      <a href="/#pricing" class="tool-btn tool-cta">اشترك الآن</a>
+    </div>
+  </header>
+
+  <div class="mobile-switcher">
+    <button class="switch-tab active" data-target="all">عرض مزدوج (الكل)</button>
+    <button class="switch-tab" data-target="tg">
+      ✈️ إدارة تليجرام <span id="tgUnreadBadge" class="unread-badge hidden">0</span>
+    </button>
+    <button class="switch-tab" data-target="wa">
+      💬 واتساب الزبون <span id="waUnreadBadge" class="unread-badge hidden">0</span>
+    </button>
+  </div>
+
+  <main class="sim-workspace" id="simWorkspace">
+    <section class="pane tg-pane" id="tgPane">
+      <div class="chat-header tg-header">
+        <div class="avatar tg-avatar">✂️</div>
+        <div class="header-info">
+          <div class="header-title">
+            <span id="tgSalonTitle">بوت إدارة صالون الأناقة</span>
+            <span class="bot-tag">BOT</span>
+          </div>
+          <div class="header-sub" id="tgStatusLine">لوحة الحلّاق • متصل ومربوط بواتساب</div>
+        </div>
+        <div class="header-pill" id="salonOpenBadge">🟢 الصالون مفتوح</div>
+      </div>
+
+      <div class="chat-messages tg-messages" id="tgMessages"></div>
+
+      <div class="quick-commands tg-commands">
+        <button data-tg-cmd="/start">/start القائمة الرئيسية</button>
+        <button data-tg-cmd="/today">📅 حجوزات اليوم</button>
+        <button data-tg-cmd="/services">✂️ الأسعار والخدمات</button>
+        <button data-tg-cmd="/hours">🕒 إدارة الساعات</button>
+        <button data-tg-cmd="/toggle">🟢/🔴 فتح أو إغلاق</button>
+      </div>
+
+      <form class="chat-input-bar" id="tgForm">
+        <input type="text" id="tgInput" placeholder="اكتب أمراً مثل /start أو /today أو اسم خدمة جديدة..." autocomplete="off" />
+        <button type="submit" class="send-btn tg-send">إرسال</button>
+      </form>
+    </section>
+
+    <div class="sync-divider">
+      <span id="syncIndicator">⇅ مزامنة فورية: أي تعديل في تليجرام يظهر فوراً على واتساب، وأي حجز جديد يصلك إشعاره لحظياً</span>
+    </div>
+
+    <section class="pane wa-pane" id="waPane">
+      <div class="chat-header wa-header">
+        <div class="avatar wa-avatar">💈</div>
+        <div class="header-info">
+          <div class="header-title">
+            <span id="waSalonTitle">صالون الأناقة</span>
+            <span class="wa-verified">✔</span>
+          </div>
+          <div class="header-sub">حساب واتساب تجاري • يرد تلقائياً</div>
+        </div>
+        <div class="header-pill wa-pill">تجربة الزبون</div>
+      </div>
+
+      <div class="chat-messages wa-messages" id="waMessages"></div>
+
+      <div class="quick-commands wa-commands">
+        <button data-wa-msg="مرحبا">👋 مرحباً / القائمة</button>
+        <button data-wa-msg="حجز موعد">📅 حجز موعد</button>
+        <button data-wa-msg="مواعيدي">📋 عرض حجزي</button>
+        <button data-wa-msg="إلغاء الحجز">❌ إلغاء الحجز</button>
+      </div>
+
+      <form class="chat-input-bar" id="waForm">
+        <input type="text" id="waInput" placeholder="اكتب كزبون (مثلاً: مرحباً، أو رقم الخدمة 1، أو اسمك)..." autocomplete="off" />
+        <button type="submit" class="send-btn wa-send">إرسال</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="/try.js?v=3"></script>
+<script src="/msgr-sim.js?v=2"></script>
+</body>
+</html>

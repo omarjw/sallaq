@@ -1,0 +1,23 @@
+.hq-pro-grid { display: grid; gap: 14px; margin-top: 18px; }
+.hq-field { display: flex; flex-direction: column; gap: 6px; }
+.hq-field label { font-weight: 700; font-size: 0.92rem; }
+.hq-input, .hq-select {
+  width: 100%; padding: 11px 14px; border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.18); background: rgba(0,0,0,0.25);
+  color: inherit; font-family: inherit; font-size: 0.95rem;
+}
+.hq-discount-box {
+  margin-top: 14px; padding: 14px; border-radius: 12px;
+  background: rgba(204, 173, 117, 0.12); border: 1px solid var(--gold-border);
+  font-size: 0.92rem; line-height: 1.65;
+}
+.hq-tg-box {
+  margin-top: 18px; padding: 16px; border-radius: 12px;
+  background: rgba(0,0,0,0.22); border: 1px solid rgba(255,255,255,0.14);
+}
+.hq-tg-msg {
+  width: 100%; min-height: 115px; margin-top: 10px; padding: 12px;
+  border-radius: 10px; background: rgba(0,0,0,0.35); color: inherit;
+  border: 1px solid rgba(255,255,255,0.14); font-family: inherit; font-size: 0.92rem;
+}
+.hq-tg-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }

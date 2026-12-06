@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حلّاق — التسجيل المسبق لباقة الفريق (Pro / Team)</title>
+  <link rel="stylesheet" href="/style.css?v=salon-gold-1">
+  <link rel="stylesheet" href="/hq-onboard.css?v=salon-gold-1">
+  <link rel="stylesheet" href="/hq-onboard-pay.css?v=salon-gold-1">
+  <link rel="stylesheet" href="/pro-reserve.css?v=salon-gold-1">
+<link rel="stylesheet" href="/theme-gold.css?v=salon-gold-1">
+</head>
+<body>
+  <header class="hq-ob-header">
+    <div class="hq-ob-wrap">
+      <a class="hq-ob-brand" href="/">
+        <span class="hq-ob-mark">💈</span>
+        <span>حلّاق</span>
+      </a>
+      <span class="hq-ob-pill">✨ حجز مسبق لباقة Pro / Team • خصم 25%</span>
+    </div>
+  </header>
+
+  <main class="hq-ob-main">
+    <section class="hq-pay-card">
+      <div class="hq-pay-head">
+        <span class="hq-step-pill">التسجيل المسبق المجاني — دون دفع مبكر</span>
+      </div>
+      <h1>احجز مقعدك في باقة الفريق (Pro / Team) بخصم 25%</h1>
+      <p class="hq-pay-sub">
+        الباقة الأساسية تشمل حتى شخصين، بينما تُخصّص باقة <strong>Pro / Team</strong> (من 3 حتى 5 أشخاص — <strong>189 ₪ כולל מע"מ / شهرياً</strong>) للفرق الأكبر مع الجدول البصري التفاعلي والتقارير الشهرية وحتى 3,000 رسالة شهرياً. سجّل بياناتك الآن لتوليد رسالة الحجز المسبق لبوت تليجرام وحجز خصم 25% على الشهر الأول عند الإطلاق.
+      </p>
+
+      <div class="hq-discount-box">
+        <strong>عرض الحجز المبكر (خصم 25% على الشهر الأول):</strong><br>
+        السعر الأساسي: 189 ₪ כולל מע"מ / شهرياً ← السعر بعد خصم 25% للشهر الأول عند الإطلاق: <strong>141.75 ₪ כולל מע"מ</strong>. لا يتم تحصيل أي مبلغ الآن.
+      </div>
+
+      <form id="proReserveForm" class="hq-pro-grid">
+        <div class="hq-field">
+          <label for="salonName">اسم الصالون / المحل</label>
+          <input id="salonName" class="hq-input" type="text" required placeholder="مثال: صالون النخبة للحلاقة">
+        </div>
+        <div class="hq-field">
+          <label for="ownerPhone">رقم الهاتف للتواصل عند الإطلاق</label>
+          <input id="ownerPhone" class="hq-input" type="tel" dir="ltr" required placeholder="050-0000000">
+        </div>
+        <div class="hq-field">
+          <label for="staffCount">عدد الطاقم المتوقع</label>
+          <select id="staffCount" class="hq-select">
+            <option value="3 أشخاص">3 أشخاص</option>
+            <option value="4 أشخاص">4 أشخاص</option>
+            <option value="5 أشخاص">5 أشخاص</option>
+          </select>
+        </div>
+        <div class="hq-field">
+          <label for="priorityNeed">ما أكثر ميزة تهمّك في باقة Pro؟</label>
+          <select id="priorityNeed" class="hq-select">
+            <option value="الجدول البصري التفاعلي (Mini App) + إدارة الفريق">الجدول البصري التفاعلي (Mini App) + إدارة الفريق</option>
+            <option value="التقارير الشهرية للخدمات والطاقم">التقارير الشهرية للخدمات والطاقم</option>
+            <option value="توسيع سقف الرسائل حتى 3,000 رسالة شهرياً">توسيع سقف الرسائل حتى 3,000 رسالة شهرياً</option>
+          </select>
+        </div>
+        <button type="submit" class="hq-pay-primary">توليد رسالة التسجيل المسبق لبوت تليجرام ←</button>
+      </form>
+
+      <div id="tgResultBox" class="hq-tg-box" hidden>
+        <strong>رسالة التسجيل المسبق الجاهزة لبوت تليجرام:</strong>
+        <textarea id="tgMessageText" class="hq-tg-msg" readonly></textarea>
+        <div class="hq-tg-actions">
+          <button type="button" id="copyMsgBtn" class="hq-code-submit">نسخ الرسالة</button>
+          <a id="openTgBotBtn" class="hq-pay-primary" href="https://t.me/" target="_blank" rel="noopener noreferrer">إرسال عبر بوت تليجرام ←</a>
+          <a href="/onboard.html" class="hq-pay-alt">العودة لصفحة الاشتراك</a>
+        </div>
+        <p id="copyFeedback" class="hq-pay-feedback" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/pro-reserve.js?v=1"></script>
+</body>
+</html>

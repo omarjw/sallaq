@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حلّاق — الاشتراك وتفعيل واتساب الصالون</title>
+  <link rel="stylesheet" href="/style.css?v=salon-gold-1">
+  <link rel="stylesheet" href="/hq-onboard.css?v=salon-gold-1">
+  <link rel="stylesheet" href="/hq-onboard-pay.css?v=salon-gold-1">
+  <script src="/hq-onboard-pay.js?v=2" defer></script>
+<link rel="stylesheet" href="/theme-gold.css?v=salon-gold-1">
+</head>
+<body>
+  <header class="hq-ob-header">
+    <div class="hq-ob-wrap">
+      <a class="hq-ob-brand" href="/">
+        <span class="hq-ob-mark">💈</span>
+        <span>حلّاق</span>
+      </a>
+      <span class="hq-ob-pill">⚡ اشتراك فوري + ربط رسمي مع Meta</span>
+    </div>
+  </header>
+
+  <main class="hq-ob-main">
+    <section id="paySection" class="hq-pay-card">
+      <div class="hq-pay-head">
+        <span id="step1Badge" class="hq-step-pill">الخطوة 1 من 2 — الدفع وتفعيل الاشتراك</span>
+      </div>
+      <h2>اختر باقتك وأتمّ الاشتراك</h2>
+      <p class="hq-pay-sub">ضمان استرداد كامل المبلغ خلال أول 7 أيام (حتى 100 رسالة تذكير صادرة). بمجرد تأكيد الدفع يُفتح زر «ابدأ الربط المباشر مع Meta الآن» للانتقال إلى صفحة الربط.</p>
+
+      <div id="paidBanner" class="hq-paid-banner" hidden>
+        ✅ تم تأكيد اشتراكك بنجاح! اضغط على زر «ابدأ الربط المباشر مع Meta الآن» بالأسفل للانتقال إلى صفحة الربط.
+      </div>
+
+      <div id="payControls">
+        <div class="hq-plans-grid">
+          <button type="button" id="planMonthly" class="hq-plan-btn is-selected">
+            <div class="hq-plan-title">
+              <span>الباقة الشهرية</span>
+              <span class="hq-plan-badge">عرض الانطلاق • כולל מע"מ</span>
+            </div>
+            <div class="hq-plan-price">49 ₪ <small>للشهر الأول כולל מע"מ</small></div>
+            <div class="hq-plan-meta">ثم 95 ₪ شهرياً • حتى شخصين • إلغاء في أي وقت</div>
+          </button>
+
+          <button type="button" id="planYearly" class="hq-plan-btn">
+            <div class="hq-plan-title">
+              <span>الباقة السنوية</span>
+              <span class="hq-plan-badge">الأكثر توفيراً • כולל מע"מ</span>
+            </div>
+            <div class="hq-plan-price">799 ₪ <small>سنوياً כולל מע"מ</small></div>
+            <div class="hq-plan-meta">حتى شخصين • حتى 1,200 رسالة/شهرياً • دفعة واحدة</div>
+          </button>
+
+          <button type="button" id="planPro" class="hq-plan-btn">
+            <div class="hq-plan-title">
+              <span>باقة الفريق (Pro / Team)</span>
+              <span class="hq-plan-badge">قريباً • خصم 25%</span>
+            </div>
+            <div class="hq-plan-price">189 ₪ <small>شهرياً כולל מע"מ</small></div>
+            <div class="hq-plan-meta">3 حتى 5 أشخاص • جدول بصري + تقارير • 3,000 رسالة</div>
+          </button>
+        </div>
+
+        <div class="hq-pay-actions">
+          <button type="button" id="payBtn" class="hq-pay-primary">ادفع 49 ₪ للشهر الأول عبر Gumroad ←</button>
+          <a id="proPreRegAction" class="hq-pay-primary" href="/pro-reserve.html" hidden>احجز مقعدك بخصم 25% على الشهر الأول عند الإطلاق ←</a>
+          <a id="manualSupportLink" class="hq-pay-alt" href="#" target="_blank" rel="noopener noreferrer" hidden>أو ادفع عبر Bit / تحويل بنكي</a>
+        </div>
+        <p id="payFeedback" class="hq-pay-feedback" role="alert"></p>
+
+        <div id="pendingBox" class="hq-pending-box" hidden>
+          ⏳ <strong>بانتظار تأكيد الدفع من Gumroad…</strong> أبقِ هذه الصفحة مفتوحة؛ بمجرد إتمام الدفع سيُفتح زر «ابدأ الربط المباشر مع Meta الآن» بالأسفل.
+        </div>
+
+        <div class="hq-code-box">
+          <h3>دفعت مسبقاً؟ أدخل مفتاح Gumroad أو كود التفعيل</h3>
+          <p class="hq-code-hint">إذا أغلقت الصفحة بعد الدفع أو دفعت عبر Bit، الصق الكود هنا لفتح زر الربط فوراً.</p>
+          <form id="codeForm" class="hq-code-form">
+            <input id="codeInput" class="hq-code-input" type="text" dir="ltr" required placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX أو HA-...">
+            <button id="codeBtn" type="submit" class="hq-code-submit">تفعيل الكود</button>
+          </form>
+          <p id="codeFeedback" class="hq-pay-feedback" role="alert"></p>
+          <ul class="hq-code-where">
+            <li><strong>الدفع عبر Gumroad:</strong> يُفتح زر الربط هنا، وتصلك نسخة من مفتاح الترخيص على <strong>بريدك الإلكتروني</strong> في إيصال Gumroad.</li>
+            <li><strong>الدفع اليدوي (Bit / تحويل بنكي):</strong> يصلك رابط وكود تفعيل مباشر بصيغة <code>HA-...</code>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="metaCtaContainer" class="hq-ob-cta-box" style="display:block;visibility:visible;opacity:1;margin-top:24px;">
+        <a id="metaConnectLink" class="hq-ob-cta-btn hq-btn-locked" href="/meta-step.html" aria-disabled="true" style="display:flex;visibility:visible;opacity:1;">
+          <span>
+            <strong>🔗 ابدأ الربط المباشر مع Meta الآن</strong>
+            <small>ينقلك إلى صفحة ربط رقم واتساب وتفعيل لوحة تليجرام</small>
+          </span>
+          <span class="hq-ob-arrow" aria-hidden="true">←</span>
+        </a>
+        <p id="metaLockNote" class="hq-lock-note" style="display:block;visibility:visible;opacity:1;">🔒 أتمّ الخطوة 1 (الدفع أو إدخال كود التفعيل) لفتح زر «ابدأ الربط المباشر مع Meta الآن».</p>
+      </div>
+    </section>
+  </main>
+<div style="text-align:center;margin:18px 0;font-size:0.9rem;"><a href="/help.html" style="color:#34d399;text-decoration:none;font-weight:700;">📖 دليل الاستخدام السريع</a></div></body>
+</html>

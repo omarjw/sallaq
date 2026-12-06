@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حلّاق — شحن باقة رسائل تذكير وإشعارات إضافية</title>
+  <link rel="stylesheet" href="/style.css?v=salon-gold-1">
+  <link rel="stylesheet" href="/hq-onboard.css?v=salon-gold-1">
+  <link rel="stylesheet" href="/hq-onboard-pay.css?v=salon-gold-1">
+  <link rel="stylesheet" href="/topup.css?v=salon-gold-1">
+<link rel="stylesheet" href="/theme-gold.css?v=salon-gold-1">
+</head>
+<body>
+  <header class="hq-ob-header">
+    <div class="hq-ob-wrap">
+      <a class="hq-ob-brand" href="/">
+        <span class="hq-ob-mark">💈</span>
+        <span>حلّاق</span>
+      </a>
+      <span class="hq-ob-pill">➕ شحن رصيد رسائل Meta الإضافي</span>
+    </div>
+  </header>
+
+  <main class="hq-ob-main">
+    <section class="hq-pay-card">
+      <div class="hq-pay-head">
+        <span class="hq-step-pill">شحن فوري • الرصيد الإضافي لا تنتهي صلاحيته</span>
+      </div>
+      <h1>شحن باقة رسائل تذكير وإشعارات إضافية</h1>
+      <p class="hq-pay-sub">
+        حجوزات الزبائن على واتساب مجانية دائماً وبلا حدود. يُستخدم هذا الرصيد لتغطية رسوم قوالب <strong>Meta (واتساب)</strong> الرسمية للتذكيرات وإشعارات الإلغاء بعد استنفاد حصتك الشهرية (1,200 رسالة).
+      </p>
+
+      <div class="hq-note-box">
+        ✅ <strong>ميزة الترحيل التلقائي:</strong> الرصيد الإضافي الذي تشحنه <strong>لا تنتهي صلاحيته بنهاية الشهر</strong>؛ يُستهلك فقط عند تجاوز حصتك الشهرية ويُرحّل ما تبقى منه للأشهر القادمة تلقائياً.
+      </div>
+
+      <div class="hq-topup-grid">
+        <button type="button" id="pack500" class="hq-plan-btn">
+          <div class="hq-plan-title">
+            <span>باقة الطوارئ — 500 رسالة</span>
+            <span class="hq-plan-badge">للمواسم</span>
+          </div>
+          <div class="hq-plan-price">35 ₪ <small>כולל מע"מ</small></div>
+          <div class="hq-plan-meta">مناسبة لنهاية الشهر أو فترات الأعياد</div>
+        </button>
+
+        <button type="button" id="pack1000" class="hq-plan-btn is-selected">
+          <div class="hq-plan-title">
+            <span>الباقة القياسية — 1,000 رسالة</span>
+            <span class="hq-plan-badge">الأوفر</span>
+          </div>
+          <div class="hq-plan-price">59 ₪ <small>כולל מע"מ</small></div>
+          <div class="hq-plan-meta">رصيد مريح يُرحّل تلقائياً دون تاريخ انتهاء</div>
+        </button>
+      </div>
+
+      <form id="topupForm">
+        <div class="hq-field">
+          <label for="salonName">اسم الصالون</label>
+          <input id="salonName" class="hq-input" type="text" required placeholder="مثال: صالون النخبة للحلاقة">
+        </div>
+        <div class="hq-field">
+          <label for="salonPhone">رقم واتساب الصالون المربوط بالنظام</label>
+          <input id="salonPhone" class="hq-input" type="tel" dir="ltr" required placeholder="050-0000000">
+        </div>
+        <button type="submit" id="topupSubmitBtn" class="hq-pay-primary">طلب شحن 1,000 رسالة (59 ₪ כולל מע"מ) ←</button>
+      </form>
+
+      <p id="topupFeedback" class="hq-pay-feedback" role="status"></p>
+
+      <p class="hq-code-hint" style="margin-top:18px;">
+        تستهلك أكثر من 2,000 رسالة شهرياً بانتظام؟
+        <a href="/pro-reserve.html" style="font-weight:700;text-decoration:underline;">باقة الفريق Pro / Team (قريباً)</a>
+        تمنحك 3,000 رسالة شهرياً مع 3–5 أشخاص بسعر أوفر.
+      </p>
+    </section>
+  </main>
+
+  <script src="/topup.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>حلّاق — إلغاء الاشتراك أو طلب الاسترداد</title>
+  <link rel="stylesheet" href="/unsubscribe.css?v=salon-gold-1">
+  <script src="/unsubscribe.js?v=3" defer></script>
+<link rel="stylesheet" href="/theme-gold.css?v=salon-gold-1">
+</head>
+<body>
+  <header class="unsub-header">
+    <div class="unsub-wrap unsub-nav">
+      <a class="unsub-brand" href="/"><span>✂</span><span>حلّاق</span></a>
+      <a class="unsub-back" href="/">→ العودة للرئيسية</a>
+    </div>
+  </header>
+
+  <main class="unsub-wrap">
+    <section class="unsub-card">
+      <h1>إلغاء الاشتراك أو طلب الاسترداد</h1>
+      <p class="unsub-lead">نأسف لمغادرتك. أخبرنا بسبب الإلغاء لنتمكن من مساعدتك أو معالجة طلبك بسرعة ووضوح.</p>
+
+      <div class="warn-box">
+        <strong>تنبيه مهم قبل تأكيد الإلغاء:</strong>
+        <ul>
+          <li><strong>فقدان عرض الشهر الأول (49 ₪):</strong> لن يتمكن نفس الرقم أو الصالون من الحصول على خصم الشهر الأول مرة أخرى؛ أي اشتراك مستقبلي سيكون بالسعر الكامل (95 ₪ شهرياً أو 799 ₪ سنوياً).</li>
+          <li><strong>مسح بيانات الصالون:</strong> عند الإلغاء يتم إيقاف البوت وحذف قائمة الخدمات وساعات العمل وسجل المواعيد، وستحتاج لإعادة الإعداد من البداية إذا قررت العودة لاحقاً.</li>
+          <li><strong>ضمان الاسترداد (7 أيام):</strong> إذا كنت ضمن أول 7 أيام من التفعيل، يُعاد كامل المبلغ المدفوع خلال 3 إلى 5 أيام عمل.</li>
+        </ul>
+      </div>
+
+      <form id="unsubForm">
+        <div class="field">
+          <label class="field-label" for="salonIdentifier">كود التفعيل الخاص بصالونك (HA-...)</label>
+          <input class="text-input" id="salonIdentifier" name="identifier" dir="ltr" required placeholder="HA-XXXXXX">
+        </div>
+
+        <div class="field">
+          <span class="field-label">ما هو السبب الرئيسي لعدم الاستمرار؟</span>
+          <div class="reasons">
+            <label class="reason-opt">
+              <input type="radio" name="reason" value="meta_issue" required>
+              <span>أواجه مشكلة في استكمال الربط مع Meta / واتساب</span>
+            </label>
+            <label class="reason-opt">
+              <input type="radio" name="reason" value="tech_issue">
+              <span>واجهت مشكلة تقنية في عمل البوت أو الإشعارات</span>
+            </label>
+            <label class="reason-opt">
+              <input type="radio" name="reason" value="price">
+              <span>سعر الاشتراك مرتفع عليّ حالياً</span>
+            </label>
+            <label class="reason-opt">
+              <input type="radio" name="reason" value="not_needed">
+              <span>لم أعد بحاجة للنظام حالياً</span>
+            </label>
+            <label class="reason-opt">
+              <input type="radio" name="reason" value="other">
+              <span>سبب آخر</span>
+            </label>
+          </div>
+        </div>
+
+        <div id="rescueBox" class="rescue-box hidden">
+          <h3 id="rescueTitle">هل تريد دعماً فنياً فورياً قبل الإلغاء؟</h3>
+          <p id="rescueText">أغلب مشاكل الربط مع Meta أو الإعداد تُحل خلال دقائق. تواصل معنا مباشرة على تليجرام وسنكمل الإعداد معك بدلاً من خسارة عرضك وبياناتك.</p>
+          <a id="rescueLink" class="rescue-btn" href="#" target="_blank" rel="noopener">تواصل مع الدعم الفني على تليجرام ←</a>
+        </div>
+
+        <div class="field">
+          <label class="field-label" for="unsubNotes">هل تود إضافة تفاصيل تساعدنا على تحسين الخدمة؟ (اختياري)</label>
+          <textarea class="text-area" id="unsubNotes" name="notes" rows="3" placeholder="اكتب ملاحظتك هنا..."></textarea>
+        </div>
+
+        <label class="confirm-check">
+          <input type="checkbox" id="confirmDelete">
+          <span>أفهم أنه عند إلغاء الاشتراك سيتم مسح إعدادات الصالون وسجل المواعيد، ولن أتمكن من الاستفادة من عرض الشهر الأول (49 ₪) مرة أخرى لنفس الرقم.</span>
+        </label>
+
+        <div class="actions">
+          <button type="submit" id="submitCancel" class="btn-danger" disabled>تأكيد إلغاء الاشتراك</button>
+          <a class="btn-keep" href="/">التراجع والاحتفاظ باشتراكي</a>
+        </div>
+      </form>
+
+      <div id="resultBox" class="result-box hidden">
+        <h2>تم تجهيز طلب إلغاء الاشتراك</h2>
+        <p>لإتمام إيقاف الصالون ومعالجة الاسترداد (إن كنت ضمن أول 7 أيام)، أرسل الملخص التالي للدعم الفني على تليجرام، ولا تنسَ إيقاف التجديد التلقائي من رابط <strong>Manage Membership</strong> في إيصال Gumroad:</p>
+        <div id="resultSummary" class="result-summary"></div>
+        <a id="sendCancelTg" class="rescue-btn" href="#" target="_blank" rel="noopener">إرسال طلب الإلغاء عبر تليجرام ←</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
